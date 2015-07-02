@@ -1,0 +1,1 @@
+Layout utilizado: https://github.com/IronSummitMedia/startbootstrap-sb-admin-2
